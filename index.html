@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="See which GitHub profile achievements you're missing - and exactly how to earn each one." />
+  <title>Achievement Hunter - GitHub</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#0d1117" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="app">
+    <header>
+      <h1>Achievement Hunter</h1>
+      <p class="sub">Which GitHub profile achievements are you missing - and how to earn each one.</p>
+      <form id="form" autocomplete="off">
+        <span class="at">@</span>
+        <input id="user" type="text" placeholder="github username" spellcheck="false" />
+        <button type="submit">Check</button>
+      </form>
+      <div id="msg" class="msg"></div>
+    </header>
+
+    <section id="who" class="who hidden">
+      <img id="avatar" alt="" />
+      <div>
+        <a id="wholink" target="_blank" rel="noopener"></a>
+        <div id="score" class="score"></div>
+      </div>
+    </section>
+
+    <section id="list" class="list"></section>
+
+    <footer>
+      Achievements scraped from the public profile page. Tiers shown are the thresholds, not your current tier.
+      Built for fun - <a href="https://github.com/Cludes/achievement-hunter" target="_blank" rel="noopener">source</a>.
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
