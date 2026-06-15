@@ -25,7 +25,7 @@ export async function onRequestGet(context) {
   let r;
   try {
     r = await fetch(`https://github.com/${user}?tab=achievements`, {
-      headers: { 'User-Agent': 'achievement-hunter (+https://achievement-hunter.pages.dev)', 'Accept': 'text/html' },
+      headers: { 'User-Agent': 'achievement-hunter (+https://gh-achievement-hunter.pages.dev)', 'Accept': 'text/html' },
     });
   } catch (e) {
     return cors(json({ error: 'fetch failed', detail: String(e) }, 502));

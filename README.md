@@ -17,4 +17,4 @@ No API key required.
 GitHub Action -> Cloudflare Pages project `achievement-hunter` on push to `master`
 (secrets `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`).
 
-Live: https://achievement-hunter.pages.dev
+Live: https://gh-achievement-hunter.pages.dev
